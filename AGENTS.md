@@ -10,6 +10,9 @@ Este repositório é um clone do [TabNews](https://tabnews.com.br) construído c
 - **Desenvolvimento:** `npm run dev`
 - **Build de produção:** `npm run build`
 - **Iniciar build:** `npm start`
+- **Lint:** `npm run lint`
+- **Formatar código:** `npm run format`
+- **Verificar formatação:** `npm run format:check`
 
 ## Convenções
 
